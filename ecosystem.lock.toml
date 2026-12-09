@@ -1,10 +1,10 @@
 version = 2
 release = "26.9.30"
-base_main_sha = "9e3e34e927e113d0eccdfd03231de4138322bd7f"
-updated_at = "2026-12-06T10:32:00Z"
+base_main_sha = "243f605cd2a5ef8dc010dfa4f7706af3e2fbc644"
+updated_at = "2026-12-09T00:49:47Z"
 
 [gymact]
-sha = "c1263423efa82d4adb1e5aa7ee7a7da4405743cf"
+sha = "f0b81bcb945b67af1b8fd534f082d944e1266be2"
 repository = "https://github.com/seanchatmangpt/gymact"
 role = "execution physics, providers, authority boundaries, receipts, verification and scoring"
 
@@ -14,12 +14,12 @@ repository = "https://github.com/seanchatmangpt/autofde-lab"
 role = "planners, policies, search, history-to-plan replay compilation and counterfactual experiment logic"
 
 [ggen_ecosystem]
-sha = "17959b71356039bfcb030ca9e1e1cef754ea64e9"
+sha = "8a40be58b679f1cff4b05bb429359db4cf70b1b6"
 repository = "https://github.com/seanchatmangpt/ggen-ecosystem"
 role = "deterministic manufacturer for downstream customer gyms"
 
 [beam4pm]
-sha = "e0b1a45a6e5685a7a28a330c278ae69c2868c88e"
+sha = "a23ef9b10d551d7e009267b331c98a281f9123df"
 repository = "https://github.com/seanchatmangpt/beam4pm"
 role = "OCEL, process mining and process-intelligence feedback"
 
@@ -49,7 +49,7 @@ repository = "https://github.com/seanchatmangpt/fdegym"
 role = "Forward Deployed Engineering environments and benchmarks"
 
 [gyms.gymact]
-sha = "c1263423efa82d4adb1e5aa7ee7a7da4405743cf"
+sha = "f0b81bcb945b67af1b8fd534f082d944e1266be2"
 repository = "https://github.com/seanchatmangpt/gymact"
 role = "canonical gym execution kernel and reference environment substrate"
 
@@ -75,7 +75,7 @@ role = "geopolitical/adversarial multi-party reference gym"
 
 [submodules]
 gymact_path = "vendor/gymact"
-gymact_commit = "c1263423efa82d4adb1e5aa7ee7a7da4405743cf"
+gymact_commit = "f0b81bcb945b67af1b8fd534f082d944e1266be2"
 autofde_lab_path = "vendor/autofde-lab"
 autofde_lab_commit = "785637a8eaf4dae70e8533e698a4266303d090f8"
 sregym_path = "vendor/SREGym"
@@ -83,9 +83,9 @@ sregym_commit = "98147f396db0aaa622c7586d4bec5bdcb4cff20f"
 fdegym_path = "vendor/fdegym"
 fdegym_commit = "c7b51338fd7659540bfb1f559b02f426a61c460f"
 ggen_ecosystem_path = "vendor/ggen-ecosystem"
-ggen_ecosystem_commit = "17959b71356039bfcb030ca9e1e1cef754ea64e9"
+ggen_ecosystem_commit = "8a40be58b679f1cff4b05bb429359db4cf70b1b6"
 beam4pm_path = "vendor/beam4pm"
-beam4pm_commit = "e0b1a45a6e5685a7a28a330c278ae69c2868c88e"
+beam4pm_commit = "a23ef9b10d551d7e009267b331c98a281f9123df"
 awesome_ai_gyms_path = "vendor/awesome-ai-gyms"
 awesome_ai_gyms_commit = "d32f01854fbc9bae52960f85e3c2a170113103b4"
 biblegym_path = "vendor/biblegym"
