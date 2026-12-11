@@ -1,7 +1,7 @@
 version = 2
 release = "26.9.30"
-base_main_sha = "243f605cd2a5ef8dc010dfa4f7706af3e2fbc644"
-updated_at = "2026-12-09T00:49:47Z"
+base_main_sha = "3e1eccf090f45dd5b9691cf2f8f3685c6e6aef3b"
+updated_at = "2026-12-11T10:22:17Z"
 
 [gymact]
 sha = "f0b81bcb945b67af1b8fd534f082d944e1266be2"
@@ -14,7 +14,7 @@ repository = "https://github.com/seanchatmangpt/autofde-lab"
 role = "planners, policies, search, history-to-plan replay compilation and counterfactual experiment logic"
 
 [ggen_ecosystem]
-sha = "8a40be58b679f1cff4b05bb429359db4cf70b1b6"
+sha = "010ef923ac4ecf0644d8f8f9999eb6e1f37115fe"
 repository = "https://github.com/seanchatmangpt/ggen-ecosystem"
 role = "deterministic manufacturer for downstream customer gyms"
 
@@ -83,7 +83,7 @@ sregym_commit = "98147f396db0aaa622c7586d4bec5bdcb4cff20f"
 fdegym_path = "vendor/fdegym"
 fdegym_commit = "c7b51338fd7659540bfb1f559b02f426a61c460f"
 ggen_ecosystem_path = "vendor/ggen-ecosystem"
-ggen_ecosystem_commit = "8a40be58b679f1cff4b05bb429359db4cf70b1b6"
+ggen_ecosystem_commit = "010ef923ac4ecf0644d8f8f9999eb6e1f37115fe"
 beam4pm_path = "vendor/beam4pm"
 beam4pm_commit = "a23ef9b10d551d7e009267b331c98a281f9123df"
 awesome_ai_gyms_path = "vendor/awesome-ai-gyms"
